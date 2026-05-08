@@ -1,0 +1,6 @@
+Invoking command in '/home/unitree/Documents/ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/unitree/Documents/ws/src/FAST_LIO_ROS2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/Documents/ws/install/fast_lio
+Invoked command in '/home/unitree/Documents/ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/unitree/Documents/ws/src/FAST_LIO_ROS2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/unitree/Documents/ws/install/fast_lio
+Invoking command in '/home/unitree/Documents/ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/unitree/Documents/ws/build/fast_lio -- -j4 -l4
+Invoked command in '/home/unitree/Documents/ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/unitree/Documents/ws/build/fast_lio -- -j4 -l4
+Invoking command in '/home/unitree/Documents/ws/build/fast_lio': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/unitree/Documents/ws/build/fast_lio
+Invoked command in '/home/unitree/Documents/ws/build/fast_lio' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/unitree/Documents/ws/build/fast_lio
